@@ -1,0 +1,23 @@
+artifact_path: file:C:/Users/User/Desktop/TAREA_MIOTI/flow_mioti/mlruns/2/models/m-07da4cb74f37463cbdccfecddff59b42/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.11
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.10.1
+model_id: m-07da4cb74f37463cbdccfecddff59b42
+model_size_bytes: 3596969
+model_uuid: m-07da4cb74f37463cbdccfecddff59b42
+prompts: null
+run_id: 1f19f40f27574c11b00161053b5480b7
+utc_time_created: '2026-03-11 10:59:35.868043'
